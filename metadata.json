@@ -1,0 +1,5 @@
+{
+  "name": "BIOL 2401 Dashboard",
+  "description": "A minimalistic learning dashboard for Anatomy and Physiology (BIOL 2401) students to access Notebook LM resources.",
+  "requestFramePermissions": []
+}
