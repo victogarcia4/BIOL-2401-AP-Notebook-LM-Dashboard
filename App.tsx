@@ -86,8 +86,30 @@ const App: React.FC = () => {
         </div>
 
         {/* Footer */}
-        <footer className="mt-24 border-t border-slate-200 pt-10 pb-12 text-center text-slate-400">
-          <p className="font-medium text-sm">&copy; {new Date().getFullYear()} BIOL 2401 Course Materials. All rights reserved.</p>
+        <footer className="mt-24 border-t border-slate-200 pt-12 pb-16 flex flex-col items-center justify-center text-slate-500">
+          <div className="flex flex-col items-center space-y-4 mb-6">
+            <div className="h-20 w-20 rounded-full border-2 border-slate-200 shadow-md overflow-hidden bg-slate-100 flex items-center justify-center transition-transform hover:scale-105 duration-300">
+              <img 
+                src="/VHGM%20pic%20foto.PNG" 
+                alt="Dr. Victor Garcia Martinez" 
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+            <div className="text-center">
+              <p className="text-base font-bold text-slate-700">
+                Built by{' '}
+                <a 
+                  href="https://48hours.live" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:text-blue-800 transition-colors underline decoration-2 underline-offset-4 font-extrabold"
+                >
+                  Dr. Victor Garcia M @48hours.live
+                </a>
+              </p>
+            </div>
+          </div>
+          <p className="font-medium text-xs text-slate-400">&copy; {new Date().getFullYear()} BIOL 2401 Course Materials. All rights reserved.</p>
         </footer>
       </main>
     </div>
