@@ -3,7 +3,7 @@ import { Header } from './components/Header';
 import { ExamTabs } from './components/ExamTabs';
 import { ObjectiveCard } from './components/ObjectiveCard';
 import { courseData } from './data';
-import { Info } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 
 const App: React.FC = () => {
   const [activeExamId, setActiveExamId] = useState(courseData[0].id);
@@ -32,7 +32,7 @@ const App: React.FC = () => {
         {!searchTerm && (
           <div className="mb-12 bg-white rounded-3xl p-8 border border-slate-200 shadow-md flex items-start space-x-6">
              <div className="p-3 bg-blue-50 rounded-2xl text-blue-600 hidden sm:block shrink-0">
-               <Info size={32} />
+               <BookOpen size={32} />
              </div>
              <div>
                <h2 className="text-3xl font-extrabold text-slate-800 mb-3">Welcome to your Learning Dashboard</h2>
